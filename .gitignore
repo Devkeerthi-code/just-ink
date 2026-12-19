@@ -1,0 +1,8 @@
+.env
+.data/
+.secure_vault/
+.agent_spool/
+node_modules/
+dist/
+__pycache__/
+*.log
