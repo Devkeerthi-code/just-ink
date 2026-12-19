@@ -42,7 +42,7 @@ async function shred(documentId) {
   } finally {
     await handle?.close();
   }
-  await fs.promises.unlink(p);
+  await fs.promises.unlink(p).catch((e) => { if (e.code !== 'ENOENT') throw e; }); // a parallel burn may have won
 }
 
 const exists = (documentId) => fs.existsSync(vaultPath(documentId));
