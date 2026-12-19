@@ -1,0 +1,23 @@
+{
+  "name": "justink-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 3000"
+  },
+  "dependencies": {
+    "@fontsource/nunito-sans": "^5.3.1",
+    "axios": "^1.22.0",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.94.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}

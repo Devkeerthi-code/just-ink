@@ -1,0 +1,60 @@
+/* JustInk design tokens. The only place colours, type, radii and motion values live. */
+:root {
+  --white: #ffffff;
+  --card: #f3f3f3;
+  --card-2: #e9e8ee;
+  --text: #1f1b2e;
+  --muted: #625d73;
+  --line: #e2e0e8;
+
+  --dark: #090612;
+  --dark-raised: #17122a;
+  --dark-line: #2b2545;
+  --dark-text: #f4f2fb;
+  --dark-muted: #b3adc8;
+
+  --violet: #7b61ff;
+  --violet-on-dark: #a594ff;
+  --violet-text: #5b3fe0;
+  --violet-soft: #efebff;
+
+  --ink-1: #4c9be8;
+  --ink-2: #7b61ff;
+  --ink-3: #ff3d9a;
+  --ink-4: #ffb020;
+  --ink: linear-gradient(100deg, var(--ink-1) 0%, var(--ink-2) 35%, var(--ink-3) 70%, var(--ink-4) 100%);
+
+  --success: #0f7a4d;
+  --success-bg: #e3f5ec;
+  --warning: #8f5200;
+  --warning-bg: #fff2da;
+  --danger: #c0263a;
+  --danger-bg: #fde8eb;
+  --info: #2563b8;
+  --info-bg: #e4effc;
+
+  --font: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-hero: clamp(2.5rem, 5.5vw, 4.5rem);
+  --fs-title: clamp(2rem, 4vw, 3rem);
+  --fs-lead: 1.25rem;
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+  --fs-tiny: 0.8125rem;
+
+  --r-card: 30px;
+  --r-panel: 36px;
+  --r-field: 18px;
+  --r-pill: 999px;
+
+  --shadow-float: 0 18px 50px -18px rgba(9, 6, 18, 0.35);
+  --shadow-pop: 0 30px 80px -20px rgba(9, 6, 18, 0.5);
+
+  --page: min(1240px, 100% - 2 * var(--gutter));
+  --gutter: clamp(16px, 4vw, 40px);
+  --section: clamp(72px, 11vw, 140px);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t: 420ms;
+  --touch: 44px;
+}
