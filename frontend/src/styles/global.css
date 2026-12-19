@@ -98,7 +98,7 @@ a:hover .roll > span, a:focus-visible .roll > span, button:hover .roll > span { 
 .menu-sheet-foot { margin-top: auto; display: grid; gap: 12px; padding-top: 32px; }
 
 @media (max-width: 880px) {
-  .nav-top .nav-links, .nav-top .nav-end .btn, .nav-float .nav-links, .nav-float .btn { display: none; }
+  .nav-top nav, .nav-top .nav-end .btn, .nav-float nav, .nav-float .btn { display: none; }
   .nav-top .wrap { grid-template-columns: 1fr auto; height: 76px; }
   .nav-menu-btn { display: inline-grid; }
   .nav-float { left: auto; right: 12px; translate: none; padding: 6px 6px 6px 12px; }
