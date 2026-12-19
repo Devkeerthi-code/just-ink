@@ -88,7 +88,7 @@ function Nav() {
       <AnimatePresence>
         {menu && (
           <motion.div
-            className="menu-sheet" role="dialog" aria-modal="true" aria-label="Menu"
+            className="menu-sheet on-dark" role="dialog" aria-modal="true" aria-label="Menu"
             initial={reduce ? { opacity: 0 } : { opacity: 0, y: -16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
           >

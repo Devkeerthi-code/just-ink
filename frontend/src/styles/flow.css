@@ -8,7 +8,7 @@
 .steps li { display: inline-flex; align-items: center; gap: 10px; padding: 6px 18px 6px 6px; border-radius: var(--r-pill); background: var(--card); font-weight: 700; color: var(--muted); }
 .step-dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #fff; font-size: var(--fs-small); }
 .steps .step-current { background: var(--dark); color: #fff; }
-.steps .step-current .step-dot { background: var(--violet); color: #fff; }
+.steps .step-current .step-dot { background: var(--violet-text); color: #fff; }
 .steps .step-done { color: var(--text); }
 .steps .step-done .step-dot { background: var(--success); color: #fff; }
 
@@ -68,7 +68,7 @@
   position: sticky; top: 92px; background: var(--dark); color: var(--dark-text); border-radius: var(--r-panel); padding: clamp(22px, 3vw, 32px);
   display: grid; gap: 18px;
 }
-.summary .panel-num { background: var(--violet); }
+.summary .panel-num { background: var(--violet-text); }
 .summary-list { margin: 0; display: grid; gap: 10px; }
 .summary-list div { display: flex; justify-content: space-between; gap: 12px; font-size: var(--fs-small); }
 .summary-list dt { color: var(--dark-muted); }
@@ -82,7 +82,7 @@
 .summary-timer strong { color: #fff; }
 .summary-timer.is-low { color: #ffcf7a; }
 .summary-pay { width: 100%; }
-.summary-pay:not(:disabled) { --bg: var(--violet); }
+.summary-pay:not(:disabled) { --bg: var(--violet-text); }
 .summary-note { display: flex; gap: 8px; color: var(--dark-muted); font-size: var(--fs-tiny); }
 .summary-note svg { flex: none; margin-top: 2px; }
 @media (max-width: 960px) { .flow-grid { grid-template-columns: 1fr; } .summary { position: static; } }

@@ -53,7 +53,7 @@ const STAGES = [
   { key: 'burned', label: 'Burned' },
 ];
 function stageIndex(o) {
-  if (o.burnedAt && o.status === 'COMPLETED') return 4;
+  if (o.burnedAt && o.status === 'COMPLETED') return 5; // every stage done
   if (o.status === 'COMPLETED') return 3;
   if (o.status === 'PRINTING') return 2;
   if (['WAITING_IN_QUEUE', 'READY_TO_PRINT', 'PRINT_FAILED'].includes(o.status)) return 1;
@@ -87,7 +87,7 @@ function BurnMoment({ at }) {
       </div>
       <div>
         <h2>Your file is gone.</h2>
-        <p>The key was destroyed and the file was deleted at <strong>{timeOf(at)}</strong>{' '}({dateTimeOf(at)}).</p>
+        <p>The key was destroyed and the file was deleted at <strong>{dateTimeOf(at)}</strong>.</p>
       </div>
     </div>
   );
